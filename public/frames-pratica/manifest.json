@@ -1,0 +1,29 @@
+{
+  "version": "1736000000000",
+  "fps": 35.90457464782574,
+  "desktop": {
+    "path": "/frames-pratica/desktop/",
+    "pattern": "frame_{i}.jpg",
+    "pad": 4,
+    "count": 360,
+    "width": 1600,
+    "height": 900
+  },
+  "mobile": {
+    "path": "/frames-pratica/mobile/",
+    "pattern": "frame_{i}.jpg",
+    "pad": 4,
+    "count": 360,
+    "width": 576,
+    "height": 1024
+  },
+  "poster": "/frames-pratica/poster.jpg",
+  "keyframes": [
+    "/frames-pratica/keyframes/scene-1.jpg",
+    "/frames-pratica/keyframes/scene-2.jpg",
+    "/frames-pratica/keyframes/scene-3.jpg",
+    "/frames-pratica/keyframes/scene-4.jpg",
+    "/frames-pratica/keyframes/scene-5.jpg",
+    "/frames-pratica/keyframes/scene-6.jpg"
+  ]
+}

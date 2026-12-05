@@ -1,0 +1,2 @@
+NEXO Demonstrative Project - AI Builders / Labrego IA.
+Students may study, adapt the code, and use the base in their own and clients' projects. Do not resell or redistribute this package as a course or third-party material. Libraries maintain their own licenses. The brand, indicators, and logistical operation are fictitious; do not present the demonstration as a real client.

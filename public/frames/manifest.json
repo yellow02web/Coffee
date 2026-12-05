@@ -1,0 +1,8 @@
+{
+  "version": "202610152044",
+  "fps": 30,
+  "desktop": { "path": "/frames/desktop/", "pattern": "frame_{i}.webp", "pad": 4, "count": 360, "width": 1600, "height": 900 },
+  "mobile": { "path": "/frames/mobile/", "pattern": "frame_{i}.webp", "pad": 4, "count": 360, "width": 576, "height": 1024 },
+  "poster": "/frames/poster.webp",
+  "keyframes": ["/frames/keyframes/scene-1.webp","/frames/keyframes/scene-2.webp","/frames/keyframes/scene-3.webp","/frames/keyframes/scene-4.webp","/frames/keyframes/scene-5.webp","/frames/keyframes/scene-6.webp"]
+}
