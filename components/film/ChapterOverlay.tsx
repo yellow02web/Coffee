@@ -35,14 +35,7 @@ export default function ChapterOverlay({ chapter }: { chapter: Chapter }) {
             </span>
           </h2>
         ) : isFirst ? (
-          <h1 className="text-[13vw] font-extrabold uppercase leading-[0.88] tracking-tightest text-ink md:text-[7.2vw]">
-            <span data-reveal className="block">
-              <span data-intro className="block">Three Parts.</span>
-            </span>
-            <span data-reveal className="block">
-              <span data-intro className="block">Eight sides. One perfect brew.</span>
-            </span>
-          </h1>
+          <> </>
         ) : (
           <h2
             data-reveal

@@ -17,7 +17,7 @@ export const TOTAL_FRAMES = 360;
 export const SCROLL_HEIGHT_VH = 500;
 
 export const CHAPTERS: Chapter[] = [
-  { id: "inicio", index: 0, label: "Three Parts", title: "Three Parts.", subtitle: "Eight sides. One perfect brew.", frames: [0, 59], layout: "bottom-left" },
+  { id: "inicio", index: 0, label: "Begin", title: "The ritual begins.", subtitle: "Scroll to begin.", frames: [0, 59], layout: "bottom-left" },
   { id: "carregar", index: 1, label: "Load It", title: "Fill the Base.", subtitle: "Cold water up to the valve. No more, no less.", frames: [60, 119], layout: "left" },
   { id: "moer", index: 2, label: "The Grind", title: "Coarse Grounds.", subtitle: "Loose in the basket. Never tamped.", frames: [120, 179], layout: "top-right" },
   { id: "extrair", index: 3, label: "Low Flame", title: "Gentle Heat.", subtitle: "Listen for the gurgle. That's the song of extraction.", frames: [180, 239], layout: "left-hud" },

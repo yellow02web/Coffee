@@ -269,36 +269,18 @@ export default function CinematicFilm() {
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-paper/90 via-paper/40 to-transparent" />
         <div aria-hidden className="film-grain pointer-events-none absolute inset-0" />
 
-        <TelemetryHud ref={hudRef} />
-
         {CHAPTERS.map((c) => (
           <ChapterOverlay key={c.id} chapter={c} />
         ))}
 
         <ProgressRail />
 
-        <div data-scroll-hint className="pointer-events-none absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-3 text-[10px] uppercase tracking-[0.35em] text-ink/40">
-          Scroll to explore
-          <span className="relative h-10 w-px overflow-hidden bg-ink/15">
-            <span className="scroll-cue absolute inset-x-0 top-0 h-4 bg-ink/60" />
+        <div data-scroll-hint className="pointer-events-none absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-3 text-[11vw] font-extrabold uppercase leading-[0.9] tracking-tightest text-ink md:text-[5.6vw]">
+          Scroll to begin
+          <span className="relative h-10 w-px overflow-hidden bg-ink/20">
+            <span className="scroll-cue absolute inset-x-0 top-0 h-4 bg-ink/80" />
           </span>
         </div>
-
-        {status !== "missing" && (
-          <div
-            ref={loaderRef}
-            role="status"
-            aria-live="polite"
-            className="film-loader pointer-events-none absolute bottom-8 left-6 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.25em] text-ink/40 md:left-10"
-          >
-            <span>
-              Loading sequence <span ref={counterRef}>00</span>%
-            </span>
-            <span className="h-px w-20 overflow-hidden bg-ink/15">
-              <span ref={loaderBar} className="block h-full origin-left scale-x-0 bg-amber transition-transform duration-300" />
-            </span>
-          </div>
-        )}
 
         {(status === "missing" || manifest?.placeholder) && (
           <div className="absolute bottom-4 left-4 right-4 z-20 md:bottom-auto md:left-auto md:right-10 md:top-24 md:max-w-[16rem] rounded-md border border-amber/30 bg-paper/95 px-3 py-2 text-[11px] leading-snug text-ink/90 backdrop-blur">

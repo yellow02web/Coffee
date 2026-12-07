@@ -21,7 +21,7 @@ const MENU = [
     img: "/images/moka.jpg",
     title: "Moka Pot Ritual",
     text: "Our signature brew. Slow, patient, perfect.",
-    tags: ["Eight Sides", "Low Flame", "Ceramic Cup"],
+    tags: ["Classic Sides", "Low Flame", "Ceramic Cup"],
   },
   {
     n: "04",
@@ -41,7 +41,7 @@ export default function Solutions() {
           <div>
             <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.35em] text-amber">Our Menu</p>
             <h2 className="max-w-3xl text-5xl font-extrabold leading-[0.92] tracking-tightest md:text-8xl">
-              Eight Drinks. <span className="text-ink/35">One Good Cup.</span>
+              Four Drinks. <span className="text-ink/35">One Good Cup.</span>
             </h2>
           </div>
           <p className="max-w-sm text-lg text-ink/60">

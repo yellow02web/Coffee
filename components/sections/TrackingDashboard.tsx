@@ -70,7 +70,7 @@ export default function TrackingDashboard() {
                 <span className="absolute inset-0 animate-ping rounded-full bg-emerald-400/70" />
                 <span className="relative h-2 w-2 rounded-full bg-emerald-400" />
               </span>
-              OTTO Brew Bar · live
+              The Ritual & Traceability
             </span>
             <span className="rounded border border-ink/10 px-2 py-0.5 uppercase tracking-widest">Illustrative</span>
           </div>
